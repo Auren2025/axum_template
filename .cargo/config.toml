@@ -1,0 +1,8 @@
+# 文件路径: ./.cargo/config.toml
+
+[alias]
+# 将 "cargo dev" 映射到 "cargo watch -x run"
+dev = "watch -x run"
+
+# (推荐) 顺便也为 "watch -x check" 创建一个别名
+c = "watch -x check"
